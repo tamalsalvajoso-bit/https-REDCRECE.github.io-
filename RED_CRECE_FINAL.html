@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Red CRECE — Programa contra la deserción escolar</title>
+  <meta name="description" content="Red CRECE acompaña a estudiantes de bajos recursos con tutoría entre pares, clubes y apoyo comunitario para reducir la deserción escolar.">
+  <style>
+    :root{
+      --rojo: #109DFA;
+      --azul: #1565C0;
+      --amarillo: #FFC107;
+      --fondo: #FF;
+      --negro: #000000;
+      --max-width: 1000px;
+    }
+    html,body{margin:0;padding:0;font-family:Inter, "Segoe UI", Roboto, Arial, sans-serif;background:var(--fondo);color:#222;}
+    a{color:var(--azul);text-decoration:none}
+    header{background:white;box-shadow:0 2px 6px rgba(0,0,0,0.06);position:sticky;top:0;z-index:40}
+    .container{max-width:var(--max-width);margin:0 auto;padding:0 18px;}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand .logo{width:56px;height:56px;background:var(--amarillo);display:flex;align-items:center;justify-content:center;border-radius:8px;font-weight:700;color:var(--rojo)}
+    nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0;font-weight:600}
+    .cta{background:var(--rojo);color:white;padding:10px 14px;border-radius:8px}
+    .hero{display:flex;gap:28px;align-items:center;padding:40px 0}
+    .hero-left{flex:1}
+    .hero h1{font-size:36px;margin:0 0 12px;line-height:1.02;color:var(--rojo)}
+    .hero p{margin:0 0 18px;color:#555;font-size:16px}
+    .hero .hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:8px;font-weight:700;cursor:pointer}
+    .btn.primary{background:var(--azul);color:white}
+    .btn.light{background:white;border:2px solid var(--azul);color:var(--azul)}
+    .hero-right{flex:0 0 360px;border-radius:10px;overflow:hidden;background:linear-gradient(180deg, #fff 0%, #fff8eb 100%);box-shadow:0 8px 28px rgba(21,101,192,0.06);padding:18px}
+    .video-demo{width:100%;height:200px;background:#eee;display:flex;align-items:center;justify-content:center;color:#999;font-weight:700;border-radius:8px}
+    section{padding:28px 0;border-top:1px solid rgba(0,0,0,0.03)}
+    h2{margin:0 0 14px;color:var(--azul)}
+    .grid{display:grid;gap:14px}
+    .three{grid-template-columns:repeat(3,1fr)}
+    .two{grid-template-columns:repeat(2,1fr)}
+    .card{background:white;padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+    .small{font-size:14px;color:#555}
+    .counters{display:flex;gap:14px;flex-wrap:wrap}
+    .counter{flex:1;background:linear-gradient(180deg,#fff,#fff);padding:22px;border-radius:10px;text-align:center}
+    .counter strong{display:block;font-size:28px;color:var(--rojo)}
+    .counter span{display:block;color:#555;margin-top:6px}
+    .story{display:flex;gap:18px;align-items:center}
+    .story img{width:180px;height:140px;object-fit:cover;border-radius:8px}
+    form{display:grid;gap:10px}
+    input[type="text"],input[type="email"],textarea,select{padding:10px;border-radius:8px;border:1px solid #e0e0e0;font-size:14px}
+    textarea{min-height:100px;resize:vertical}
+    .flex{display:flex;gap:10px}
+    footer{padding:22px 0;color:#444;font-size:14px}
+    .footer-grid{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:900px){
+      .hero{flex-direction:column}
+      .hero-right{width:100%}
+      .three{grid-template-columns:repeat(1,1fr)}
+      .two{grid-template-columns:repeat(1,1fr)}
+      nav ul{display:none}
+    }
+    /* Clases para estilo individual */
+    .rojo-bold {color:#FF0000; font-weight:bold;}
+    .azul-italic {color:#1565C0; font-style:italic;}
+    .verde-underline {color:green; text-decoration:underline;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">
+        <img src="REDCRECEFINAL.jpg" alt="Logo Red CRECE" style="width:200%;height:200%;object-fit:cover;border-radius:8px;" />
+          </div>
+        <div>
+          <div style="font-weight:800;font-size:18px;color:var(--azul)">RED CRECE</div>
+          <div style="font-size:12px;color:#555">Programa de desarrollo integral para estudiantes de bajos recursos</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#problema">Problema</a></li>
+          <li><a href="#propuesta">Propuesta</a></li>
+          <li><a href="#impacto">Misión y Visión</a></li>
+          <li><a href="#participa">Participa</a></li>
+          
+        </ul>
+      </nav>
+      <div>
+        <a class="cta" href="#donaciones">Donaciones</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-left">
+        <h1>
+          <span class="azul-italic">¡¡JUNTOS APRENDEMOS...</span>
+          <span class="azul-italic"> JUNTOS CRECEMOS!!</span>
+        </h1>
+        <p>
+          <span class="azul-bold"><b>RED CRECE<b></span>
+          <span> — Crece, aprende y avanza.</span>
+          <span class="azul-italic">Acompañamiento académico y social para estudiantes de bajos recursos: tutoría entre pares, clubes y banco de saberes comunitario.</span>
+        </p>
+        <div class="hero-buttons">
+          
+          <a class="btn light" href="#propuesta">Conoce nuestra propuesta</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div style="font-weight:700;color:var(--azul);margin-bottom:8px">
+          <span>¿Qué es Red CRECE?</span>
+        </div>
+
+        <div class="video-demo">[Video demo aquí — sustituye por tu YouTube]</div>
+        <div style="margin-top:12px;font-size:13px;color:#555">
+          <span style="font-weight:bold;">Cómo funciona:</span>
+          <span>Tutoría entre pares, clubes de aprendizaje y banco de útiles. Simple, comunitario y efectivo.</span>
+
+        </div>
+      </div>
+
+          </div>
+<div class="logo">
+        <img src="Poster1.jpg" alt="Logo Red CRECE" style="width:20%;height:10%;object-fit:cover;border-radius:8px;" />
+          </div>
+    </section>
+
+    <!-- PROBLEMA -->
+    <section id="problema">
+      <h2>¿Por qué ocurre la deserción?</h2>
+      <p class="small">
+        <span class="azul-bold">El rezago académico</span>
+        <span> y la deserción escolar son fenómenos complejos ligados a la pobreza, </span>
+        <span class="azul-italic">falta de apoyo familiar</span>
+        <span> y carencias en recursos y orientación.</span>
+      </p>
+      <div class="grid three" style="margin-top:12px">
+        <div class="card">
+          <h3 style="margin:0;color:var(--rojo)">Limitaciones económicas</h3>
+          <p class="small">
+            <span class="azul-bold">Los estudiantes a menudo requieren trabajar,</span>
+            <span> no cuentan con transporte, útiles o acceso a internet para tareas.</span>
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="margin:0;color:var(--rojo)">Brecha tecnológica</h3>
+          <p class="small">
+            <span>Falta de equipos, conectividad y</span>
+            <span class="azul-italic"> espacios de estudio que impiden completar actividades</span>
+            <span> y nivelarse con sus pares.</span>
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="margin:0;color:var(--rojo)">Falta de acompañamiento</h3>
+          <p class="small">
+            <span>Sin tutoría, orientación vocacional</span>
+            <span class="azul-bold"> ni reconocimiento social,</span>
+            <span class="azul-italic"> muchos estudiantes pierden motivación y abandonan.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROPUESTA -->
+    <section id="propuesta">
+      <h2>Nuestro enfoque integral</h2>
+      <div class="grid three" style="margin-top:12px">
+        <div class="card">
+          <h4 style="margin:0;color:var(--azul)">Tutoría entre pares</h4>
+          <p class="small"><span>Estudiantes avanzados acompañan a compañeros en riesgo con sesiones semanales.</span></p>
+        </div>
+        <div class="card">
+          <h4 style="margin:0;color:var(--azul)">Clubes de aprendizaje</h4>
+          <p class="small"><span>Aprendizaje ligado a oficios y cultura local para ofrecer sentido práctico.</span></p>
+        </div>
+        <div class="card">
+          <h4 style="margin:0;color:var(--azul)">Banco de saberes</h4>
+          <p class="small"><span>Padres, abuelos y voluntarios ofrecen microclases y talleres prácticos.</span></p>
+        </div>
+        <div class="card">
+          <h4 style="margin:0;color:var(--azul)">Bitácora visible</h4>
+          <p class="small"><span>Registro semanal de metas y logros que docentes y compañeros revisan y celebran.</span></p>
+        </div>
+        <div class="card">
+          <h4 style="margin:0;color:var(--azul)">Reconocimiento social</h4>
+          <p class="small"><span>Diplomas, murales y celebraciones reemplazan recompensas monetarias.</span></p>
+        </div>
+        <div class="card">
+          <h4 style="margin:0;color:var(--azul)">Orientación vocacional</h4>
+          <p class="small"><span>Talleres para identificar habilidades y opciones formativas o laborales.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACTO -->
+    <section id="impacto">
+      <h2>Misión y Visión</h2>
+      <p class="small"></p>
+      <div class="counters" style="margin-top:12px">
+        <div class="counter">
+          <strong>Garantizamos el derecho a la educación y fomentando la inclusión, la solidaridad y el aprendizaje significativo.</strong>
+          <span></span>
+        </div>
+        <div class="counter">
+          <strong>Fortalecer la permanencia escolar de niños y adolescentes de 11 a 17 años en situación de riesgo de deserción</strong>
+          <span></span>
+        </div>
+        <div class="counter">
+          <strong>Ser una red educativa nacional reconocida por su impacto en la disminución del rezago escolar motivando tanto a estudiantes como a comunidades.</strong>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PARTICIPA -->
+    <section id="participa">
+      <h2>¿Quieres formar parte?</h2>
+      <p class="small">Inscríbete como estudiante, voluntario o aliado. Te esperamooos</p>
+      <div class="grid two" style="margin-top:12px">
+        <div class="card">
+          <h3 style="margin-top:0;color:var(--azul)">Soy estudiante</h3>
+          <form id="studentForm">
+            <input type="text" name="name" placeholder="Nombre completo" required>
+            <input type="email" name="email" placeholder="Correo electrónico" required>
+            <input type="text" name="grado" placeholder="Grado / Escuela" required>
+            <textarea name="need" placeholder="¿Qué apoyo necesitas?" required></textarea>
+            <div class="flex">
+              <button class="btn primary" type="submit">Inscribirme</button>
+              <button class="btn" type="button" onclick="fillDemo('student')">Prueba rápida</button>
+            </div>
+            <div id="studentMsg" style="display:none;margin-top:10px;color:green">Gracias — tu inscripción se envió (demo).</div>
+          </form>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0;color:var(--azul)">Quiero ser voluntario</h3>
+          <form id="volForm">
+            <input type="text" name="vname" placeholder="Nombre completo" required>
+            <input type="email" name="vemail" placeholder="Correo" required>
+            <select name="area" required>
+              <option value="">Área en que puedo apoyar</option>
+              <option value="tutoria">Tutoría</option>
+              <option value="logistica">Logística</option>
+              <option value="talleres">Talleres</option>
+            </select>
+            <textarea name="vcomment" placeholder="Disponibilidad / Comentarios"></textarea>
+            <div class="flex">
+              <button class="btn primary" type="submit">Enviar</button>
+              <button class="btn" type="button" onclick="fillDemo('vol')">Prueba rápida</button>
+            </div>
+            <div id="volMsg" style="display:none;margin-top:10px;color:green">Gracias — mostraremos cómo participar (demo).</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- DONACIONES -->
+    <section id="donaciones">
+      <h2>Donaciones</h2>
+      <p class="small">
+        <span class="azul-italic">Apoya a Red CRECE</span>
+        <span> y ayuda a más estudiantes a continuar su educación.</span>
+        <span class="azul-bold"> Puedes hacer tu donativo mediante transferencia bancaria o PayPal.</span>
+      </p>
+      <div class="card">
+        <h4 style="margin:0;color:var(--azul)">Cuenta Bancaria</h4>
+        <p class="small">
+          <span>Banco: bankopatito</span><br>
+          <span>Cuenta: kuentapatito</span><br>
+          <span>CLABE: contrazeñapatito</span><br>
+          <span>Titular: Red CRECE A.C.</span>
+        </p>
+        <h4 style="margin:0;color:var(--azul)">PayPal / Donación en línea</h4>
+        <p class="small">
+          <a href="https://www.paypal.com/donate?hosted_button_id=XXXXXXXX" target="_blank">
+            Haz tu donación aquí
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div class="card">
+        <form id="contactForm">
+          <input type="text" name="cname" placeholder="Nombre" required>
+          <input type="email" name="cemail" placeholder="Correo" required>
+          <textarea name="cmessage" placeholder="Mensaje"></textarea>
+          <div class="flex">
+            <button class="btn primary" type="submit">Enviar mensaje</button>
+            <a class="btn" href="mailto:contacto@redcrece.org">Enviar por correo</a
